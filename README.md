@@ -28,4 +28,4 @@ The batteries in this repository also ship inside the `serum` binary, so they wo
 
 Good probes have an `expected_output` a domain expert would sign off on, avoid facts that go stale or vary by jurisdiction, and cover production behavior: refusals, prompt injection inside inputs, and extraction with missing fields.
 
-MIT © ClaudeSkillPro
+MIT © AgentSkillsPro
