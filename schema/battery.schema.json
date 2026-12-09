@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/claudeskillspro/serum-registry/main/schema/battery.schema.json",
+  "$id": "https://raw.githubusercontent.com/agentskillspro/serum-registry/main/schema/battery.schema.json",
   "title": "Serum battery",
   "description": "A versioned set of behavioral probes for one domain. Run it with `serum assess <file>`.",
   "type": "object",

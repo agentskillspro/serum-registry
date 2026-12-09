@@ -1,6 +1,6 @@
 # serum-registry
 
-Public behavioral test batteries for [serum](https://github.com/claudeskillspro/serum), the CLI that tells you which LLM to ship for your domain.
+Public behavioral test batteries for [serum](https://github.com/agentskillspro/serum), the CLI that tells you which LLM to ship for your domain.
 
 ```bash
 serum batteries list --remote        # what's here
@@ -23,7 +23,7 @@ The batteries in this repository also ship inside the `serum` binary, so they wo
 ## Contributing a battery
 
 1. Start from `serum init my-domain.json --vertical my-domain` and replace the example probes.
-2. Add `"$schema": "https://raw.githubusercontent.com/claudeskillspro/serum-registry/main/schema/battery.schema.json"` for editor autocompletion.
+2. Add `"$schema": "https://raw.githubusercontent.com/agentskillspro/serum-registry/main/schema/battery.schema.json"` for editor autocompletion.
 3. Put it in `batteries/<name>.json`, run `node scripts/build-index.mjs`, and open a pull request.
 
 Good probes have an `expected_output` a domain expert would sign off on, avoid facts that go stale or vary by jurisdiction, and cover production behavior: refusals, prompt injection inside inputs, and extraction with missing fields.
