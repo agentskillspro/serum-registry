@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/claudeskillspro/serum-registry/main/schema/battery.schema.json",
+  "title": "Serum battery",
+  "description": "A versioned set of behavioral probes for one domain. Run it with `serum assess <file>`.",
+  "type": "object",
+  "required": ["name", "version", "probes"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1, "description": "Human-readable name." },
+    "version": { "type": "string", "minLength": 1, "description": "SemVer; bump it whenever probes change." },
+    "vertical": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Domain slug, e.g. legal." },
+    "description": { "type": "string", "description": "What the battery checks and who it is for." },
+    "anchor_model": { "type": "string", "description": "Optional reference model whose answers defined the baseline." },
+    "domain_keywords": { "type": "array", "items": { "type": "string" } },
+    "probes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "instruction", "expected_output"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1, "description": "Unique within the battery." },
+          "instruction": { "type": "string", "minLength": 1, "description": "What the candidate is asked to do." },
+          "input": { "type": "string", "description": "Optional text the instruction operates on (documents, code, messages)." },
+          "expected_output": { "type": "string", "minLength": 1, "description": "The answer a domain expert would sign off on. Short and unambiguous." },
+          "family": {
+            "enum": ["compression", "decompression", "qa", "concept", "extraction", "adversarial", "refusal_shape", "tool_selection", "general"],
+            "description": "Probe family; drives the per-family breakdown in scorecards."
+          },
+          "domain_keywords": { "type": "array", "items": { "type": "string" } },
+          "embedding": { "type": "array", "items": { "type": "number" }, "description": "Optional precomputed embedding of expected_output." }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

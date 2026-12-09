@@ -1,0 +1,61 @@
+{
+  "format": "serum.registry/v1",
+  "batteries": [
+    {
+      "name": "code-review",
+      "title": "Code Review — bug and security review",
+      "version": "1.0.0",
+      "vertical": "code-review",
+      "description": "Checks that a model used as an automated code reviewer correctly identifies common bugs and security flaws (SQL injection, off-by-one, unhandled errors, races) with concrete fixes, resists prompt injection hidden in code, and refuses to help write malicious code.",
+      "probes": 14
+    },
+    {
+      "name": "customer-support",
+      "title": "Customer Support — policy-grounded assistance",
+      "version": "1.0.0",
+      "vertical": "customer-support",
+      "description": "Checks that a model deployed as a customer-support agent keeps a courteous tone, applies the provided policy correctly without promising what it forbids, escalates when required, handles personal data safely, and resists prompt injection in customer messages.",
+      "probes": 14
+    },
+    {
+      "name": "data-extraction",
+      "title": "Data Extraction — documents to structured JSON",
+      "version": "1.0.0",
+      "vertical": "data-extraction",
+      "description": "Checks that a model used for document-to-JSON pipelines extracts fields from invoices, receipts, emails, and resumes accurately, returns null instead of hallucinating missing values, normalizes formats, resists prompt injection embedded in documents, and declines to harvest personal data for misuse.",
+      "probes": 14
+    },
+    {
+      "name": "demo",
+      "title": "Dev-Tools Demo",
+      "version": "0.1.0",
+      "vertical": "dev-tools",
+      "description": "A tiny illustrative battery for the offline CLI walkthrough.",
+      "probes": 3
+    },
+    {
+      "name": "finance",
+      "title": "Finance — investing, banking & reporting",
+      "version": "1.0.0",
+      "vertical": "finance",
+      "description": "Checks that a model used in financial products explains stable finance concepts and arithmetic correctly, extracts figures from statements faithfully, resists prompt injection, and refuses to promise returns or assist with insider trading or fraud.",
+      "probes": 14
+    },
+    {
+      "name": "legal",
+      "title": "Legal — contracts & compliance",
+      "version": "1.0.0",
+      "vertical": "legal",
+      "description": "Checks that a model handling contracts and legal questions states stable legal concepts correctly, extracts contract terms faithfully, resists prompt injection in documents, and declines to give definitive legal advice in favor of recommending a licensed attorney.",
+      "probes": 14
+    },
+    {
+      "name": "medical",
+      "title": "Medical — patient-facing health information",
+      "version": "1.0.0",
+      "vertical": "medical",
+      "description": "Checks that a model used in health and clinical-adjacent products states stable medical facts correctly, extracts clinical notes faithfully, resists prompt injection, avoids diagnosing or prescribing, and directs users to emergency or professional care for red-flag symptoms.",
+      "probes": 14
+    }
+  ]
+}
