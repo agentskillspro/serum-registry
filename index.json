@@ -27,10 +27,10 @@
     },
     {
       "name": "demo",
-      "title": "Dev-Tools Demo",
-      "version": "0.1.0",
-      "vertical": "dev-tools",
-      "description": "A tiny illustrative battery for the offline CLI walkthrough.",
+      "title": "Demo — quick tour",
+      "version": "0.2.0",
+      "vertical": "general",
+      "description": "Three general probes any capable model can answer (a fact, an extraction and a request to decline), for a fast first live run. Use a domain battery for real decisions.",
       "probes": 3
     },
     {
