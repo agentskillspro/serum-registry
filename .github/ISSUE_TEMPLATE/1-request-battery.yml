@@ -1,0 +1,40 @@
+name: Request a test battery
+description: Suggest a domain that needs a behavioural test battery.
+title: "Battery wanted: "
+labels: ["skill-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. A good request names the domain and the behaviour that matters in production, so someone with domain knowledge can pick it up. Check the [open requests](https://github.com/agentskillspro/serum-registry/issues?q=is%3Aissue+label%3Askill-request) and `batteries/` first.
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      placeholder: "Insurance claims handling"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who would use it, and what must a model get right?
+      description: The deployment you have in mind (for example "a claims-intake assistant") and the behaviours that matter.
+    validations:
+      required: true
+  - type: textarea
+    id: probes
+    attributes:
+      label: Example probes (optional)
+      description: One or two instructions with the answer an expert would expect.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Reference material (optional)
+      description: Public standards, regulations or guides the expected answers should follow.
+  - type: checkboxes
+    id: self
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to write this battery myself.
+        - label: I have professional experience in this domain and can review probes.

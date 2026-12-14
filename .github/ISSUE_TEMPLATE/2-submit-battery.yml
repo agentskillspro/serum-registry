@@ -1,0 +1,39 @@
+name: Submit a test battery
+description: You've written a battery and want it in the registry, but would rather not open a pull request yourself.
+title: "Submit battery: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A pull request is the fastest route: see [Add a test battery](https://github.com/agentskillspro/serum-registry/blob/main/CONTRIBUTING.md#add-a-test-battery). If you'd rather not, link your battery here and a maintainer or another contributor can turn it into a PR.
+  - type: input
+    id: name
+    attributes:
+      label: Battery name
+      description: Lowercase letters, digits, - or _. Users will run `serum batteries pull <name>`.
+      placeholder: insurance-claims
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Where is the JSON file?
+      description: A link to a public repository, gist or file.
+    validations:
+      required: true
+  - type: textarea
+    id: scores
+    attributes:
+      label: Results (optional)
+      description: Output of `serum assess <file> -m <model>` for one or two models, if you ran it.
+      render: text
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmations
+      options:
+        - label: I wrote these probes or have the right to contribute them, and I agree to license them under MIT.
+          required: true
+        - label: The inputs contain no real personal data and no copyrighted documents.
+          required: true

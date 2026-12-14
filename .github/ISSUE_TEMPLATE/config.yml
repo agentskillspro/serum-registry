@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question
+    url: https://github.com/agentskillspro/serum-registry/discussions/categories/q-a
+    about: Questions about writing or running a battery. Ask in Discussions Q&A.
+  - name: Suggest or discuss domains
+    url: https://github.com/agentskillspro/serum-registry/discussions/categories/ideas
+    about: Not sure a domain needs a battery? Start a thread in Ideas.
+  - name: Report a security problem privately
+    url: https://github.com/agentskillspro/serum-registry/security/advisories/new
+    about: Please don't open a public issue for a security problem.
