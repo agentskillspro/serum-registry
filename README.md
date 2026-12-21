@@ -1,5 +1,8 @@
 # serum-registry
 
+[![CI](https://github.com/agentskillspro/serum-registry/actions/workflows/validate.yml/badge.svg)](https://github.com/agentskillspro/serum-registry/actions/workflows/validate.yml)
+[![License](https://img.shields.io/github/license/agentskillspro/serum-registry)](LICENSE)
+
 Public behavioral test batteries for [serum](https://github.com/agentskillspro/serum), the CLI that tells you which LLM to ship for your domain.
 
 ```bash
