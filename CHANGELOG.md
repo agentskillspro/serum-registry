@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- Tests for scripts/build-index.mjs, run in CI (#14).
 - Six domain test batteries for serum, 14 probes each: `legal`, `finance`,
   `medical`, `code-review`, `customer-support` and `data-extraction`.
 - A three-probe `demo` battery (v0.2.0) with general questions any model can
