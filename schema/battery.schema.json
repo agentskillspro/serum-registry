@@ -8,7 +8,7 @@
   "properties": {
     "$schema": { "type": "string" },
     "name": { "type": "string", "minLength": 1, "description": "Human-readable name." },
-    "version": { "type": "string", "minLength": 1, "description": "SemVer; bump it whenever probes change." },
+    "version": { "type": "string", "minLength": 1, "pattern": "^(0|[1-9][0-9]*)[.](0|[1-9][0-9]*)[.](0|[1-9][0-9]*)(-(0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)([.](0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*))*)?$", "description": "SemVer; bump it whenever probes change." },
     "vertical": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$", "description": "Domain slug, e.g. legal." },
     "description": { "type": "string", "description": "What the battery checks and who it is for." },
     "anchor_model": { "type": "string", "description": "Optional reference model whose answers defined the baseline." },
