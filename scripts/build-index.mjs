@@ -4,6 +4,8 @@
 //   node scripts/build-index.mjs --check  # fail if index.json is stale or a battery is invalid
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 
+const schema = JSON.parse(readFileSync(new URL("../schema/battery.schema.json", import.meta.url), "utf8"));
+const versionPattern = new RegExp(schema.properties.version.pattern);
 const FAMILIES = new Set(["compression", "decompression", "qa", "concept", "extraction", "adversarial", "refusal_shape", "tool_selection", "general"]);
 const errors = [];
 const entries = [];
@@ -19,7 +21,9 @@ for (const file of readdirSync("batteries").filter((f) => f.endsWith(".json")).s
   }
   const err = (m) => errors.push(`${file}: ${m}`);
   if (!/^[a-z0-9][a-z0-9_-]*$/.test(name)) err("file name must be lowercase letters, digits, - or _");
-  for (const k of ["name", "version"]) if (typeof b[k] !== "string" || !b[k].trim()) err(`missing "${k}"`);
+  if (typeof b.name !== "string" || !b.name.trim()) err('missing "name"');
+  if (typeof b.version !== "string" || !b.version.trim()) err('missing "version"');
+  else if (!versionPattern.test(b.version)) err(`version "${b.version}" must be SemVer, for example 1.0.0`);
   if (!Array.isArray(b.probes) || b.probes.length === 0) err("needs at least one probe");
   const ids = new Set();
   for (const [i, p] of (b.probes ?? []).entries()) {
