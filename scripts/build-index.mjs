@@ -49,7 +49,18 @@ if (errors.length) {
 }
 const index = JSON.stringify({ format: "serum.registry/v1", batteries: entries }, null, 2) + "\n";
 if (process.argv.includes("--check")) {
-  if (readFileSync("index.json", "utf8") !== index) {
+  let current;
+  try {
+    current = readFileSync("index.json", "utf8");
+  } catch (e) {
+    console.error(
+      e.code === "ENOENT"
+        ? "index.json is missing: run node scripts/build-index.mjs and commit the result"
+        : `could not read index.json: ${e.message}`,
+    );
+    process.exit(1);
+  }
+  if (current !== index) {
     console.error("index.json is stale: run `node scripts/build-index.mjs` and commit the result");
     process.exit(1);
   }

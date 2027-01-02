@@ -23,4 +23,7 @@ All notable changes to this project are documented here. The format follows
 ### Changed
 - CI checks that a battery's version is SemVer (#15).
 
+### Fixed
+- build-index.mjs --check reports a missing index.json instead of crashing (#17).
+
 [Unreleased]: https://github.com/agentskillspro/serum-registry/commits/main
