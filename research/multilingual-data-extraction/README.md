@@ -83,10 +83,13 @@ python research/multilingual-data-extraction/summarize.py --ordinals 3,5,6,7,8,1
 ```
 
 The remaining seven probes (including date-ambiguous 04) were not evaluated
-as part of this matched dataset. A broader study should use stronger,
-different-family multilingual models and an independent multilingual judge
-on the full battery through Serum, plus native review of the judge's labels;
-keep objective scores separate. An initial four-slot smoke run with two
+as part of this pilot. A separate [full 14-probe Serum study](full-study/README.md)
+now compares four larger open-weight candidates across all four languages,
+with 224 candidate generations and 256 live judge evaluations (including 32
+controls). It reports objective exact-output results separately and tests
+sensitivity to excluding probe 04. The full study uses a single judge model;
+independent native-language validation of its labels and comparisons across
+judge families remain open. An initial four-slot smoke run with two
 English responses was interrupted due to CPU throughput and excluded; the
 published grid is complete, with a consistent two-thread single-slot setup.
 No paid GPU or API was used.

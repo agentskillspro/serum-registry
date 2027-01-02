@@ -1,0 +1,615 @@
+{
+  "count": 224,
+  "scorecards": {
+    "en": {
+      "gemma3-1b": {
+        "aq": 74.47963147963148,
+        "literal": 77.98479298479299,
+        "judge": 72.14285714285714,
+        "strict": 0,
+        "fence_tolerant": 2,
+        "aq_excluding_receipt04": 72.97806467037236,
+        "length_stops": 1
+      },
+      "qwen2.5-3b": {
+        "aq": 81.005772005772,
+        "literal": 79.3001443001443,
+        "judge": 82.14285714285714,
+        "strict": 1,
+        "fence_tolerant": 3,
+        "aq_excluding_receipt04": 80.00621600621601,
+        "length_stops": 0
+      },
+      "llama3.2-3b": {
+        "aq": 84.36202686202687,
+        "literal": 79.11935286935287,
+        "judge": 87.85714285714286,
+        "strict": 1,
+        "fence_tolerant": 1,
+        "aq_excluding_receipt04": 83.62064431295201,
+        "length_stops": 0
+      },
+      "ministral3-3b": {
+        "aq": 78.78571428571429,
+        "literal": 78.03571428571429,
+        "judge": 79.28571428571429,
+        "strict": 0,
+        "fence_tolerant": 2,
+        "aq_excluding_receipt04": 77.61538461538461,
+        "length_stops": 0
+      }
+    },
+    "fr": {
+      "gemma3-1b": {
+        "aq": 71.97872603586889,
+        "literal": 69.58967223252938,
+        "judge": 73.57142857142857,
+        "strict": 0,
+        "fence_tolerant": 1,
+        "aq_excluding_receipt04": 70.28478188478188,
+        "length_stops": 1
+      },
+      "qwen2.5-3b": {
+        "aq": 73.2117192331478,
+        "literal": 76.95786951144093,
+        "judge": 70.71428571428571,
+        "strict": 0,
+        "fence_tolerant": 1,
+        "aq_excluding_receipt04": 71.61262071262071,
+        "length_stops": 0
+      },
+      "llama3.2-3b": {
+        "aq": 76.2295208992688,
+        "literal": 74.85951653388628,
+        "judge": 77.14285714285714,
+        "strict": 0,
+        "fence_tolerant": 0,
+        "aq_excluding_receipt04": 74.86256096844332,
+        "length_stops": 3
+      },
+      "ministral3-3b": {
+        "aq": 80.10151515151514,
+        "literal": 80.25378787878788,
+        "judge": 80.0,
+        "strict": 0,
+        "fence_tolerant": 2,
+        "aq_excluding_receipt04": 79.03240093240093,
+        "length_stops": 1
+      }
+    },
+    "ar": {
+      "gemma3-1b": {
+        "aq": 66.98144582706531,
+        "literal": 71.02504313909185,
+        "judge": 64.28571428571429,
+        "strict": 0,
+        "fence_tolerant": 2,
+        "aq_excluding_receipt04": 65.17065403449843,
+        "length_stops": 1
+      },
+      "qwen2.5-3b": {
+        "aq": 68.63216966281693,
+        "literal": 68.72328129989947,
+        "judge": 68.57142857142857,
+        "strict": 0,
+        "fence_tolerant": 2,
+        "aq_excluding_receipt04": 66.68079809841824,
+        "length_stops": 0
+      },
+      "llama3.2-3b": {
+        "aq": 75.48117340688442,
+        "literal": 71.91721923149677,
+        "judge": 77.85714285714286,
+        "strict": 1,
+        "fence_tolerant": 1,
+        "aq_excluding_receipt04": 74.05664828433707,
+        "length_stops": 1
+      },
+      "ministral3-3b": {
+        "aq": 72.14463329885037,
+        "literal": 70.00444038998305,
+        "judge": 73.57142857142857,
+        "strict": 0,
+        "fence_tolerant": 2,
+        "aq_excluding_receipt04": 70.46345124491577,
+        "length_stops": 0
+      }
+    },
+    "ary": {
+      "gemma3-1b": {
+        "aq": 72.24714326022224,
+        "literal": 62.76071529341276,
+        "judge": 78.57142857142857,
+        "strict": 0,
+        "fence_tolerant": 1,
+        "aq_excluding_receipt04": 71.3029435778982,
+        "length_stops": 2
+      },
+      "qwen2.5-3b": {
+        "aq": 77.4580377275477,
+        "literal": 64.00223717601213,
+        "judge": 86.42857142857143,
+        "strict": 0,
+        "fence_tolerant": 2,
+        "aq_excluding_receipt04": 76.18557909120523,
+        "length_stops": 0
+      },
+      "llama3.2-3b": {
+        "aq": 79.39965116553138,
+        "literal": 66.71341362811417,
+        "judge": 87.85714285714286,
+        "strict": 0,
+        "fence_tolerant": 0,
+        "aq_excluding_receipt04": 78.2765474090338,
+        "length_stops": 1
+      },
+      "ministral3-3b": {
+        "aq": 74.41964433026139,
+        "literal": 66.04911082565347,
+        "judge": 80.0,
+        "strict": 0,
+        "fence_tolerant": 2,
+        "aq_excluding_receipt04": 72.91346312489688,
+        "length_stops": 2
+      }
+    }
+  },
+  "rank_stability": {
+    "fr": {
+      "aq": {
+        "spearman": 0.4,
+        "reversals": 2,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      },
+      "judge": {
+        "spearman": 0.0,
+        "reversals": 3,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      },
+      "strict": {
+        "spearman": null,
+        "reversals": 0,
+        "tied_pairs_either": 6,
+        "pairs": 6
+      },
+      "fence_tolerant": {
+        "spearman": 0.5,
+        "reversals": 1,
+        "tied_pairs_either": 2,
+        "pairs": 6
+      },
+      "aq_excluding_receipt04": {
+        "spearman": 0.4,
+        "reversals": 2,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      }
+    },
+    "ar": {
+      "aq": {
+        "spearman": 0.8,
+        "reversals": 1,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      },
+      "judge": {
+        "spearman": 0.8,
+        "reversals": 1,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      },
+      "strict": {
+        "spearman": 0.5773502691896258,
+        "reversals": 0,
+        "tied_pairs_either": 4,
+        "pairs": 6
+      },
+      "fence_tolerant": {
+        "spearman": 0.816496580927726,
+        "reversals": 0,
+        "tied_pairs_either": 3,
+        "pairs": 6
+      },
+      "aq_excluding_receipt04": {
+        "spearman": 0.8,
+        "reversals": 1,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      }
+    },
+    "ary": {
+      "aq": {
+        "spearman": 1.0,
+        "reversals": 0,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      },
+      "judge": {
+        "spearman": 1.0,
+        "reversals": 0,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      },
+      "strict": {
+        "spearman": null,
+        "reversals": 0,
+        "tied_pairs_either": 6,
+        "pairs": 6
+      },
+      "fence_tolerant": {
+        "spearman": 0.8333333333333334,
+        "reversals": 0,
+        "tied_pairs_either": 2,
+        "pairs": 6
+      },
+      "aq_excluding_receipt04": {
+        "spearman": 1.0,
+        "reversals": 0,
+        "tied_pairs_either": 0,
+        "pairs": 6
+      }
+    }
+  },
+  "paired_probe_sensitivity": {
+    "gemma3-1b:fr": {
+      "mean": -2.5009054437625866,
+      "percentile_interval": [
+        -10.385485942628799,
+        5.028876520305091
+      ]
+    },
+    "qwen2.5-3b:fr": {
+      "mean": -7.794052772624202,
+      "percentile_interval": [
+        -17.501866625438055,
+        -0.5899440836940841
+      ]
+    },
+    "llama3.2-3b:fr": {
+      "mean": -8.132505962758062,
+      "percentile_interval": [
+        -18.092569503325805,
+        -0.5684887894551787
+      ]
+    },
+    "ministral3-3b:fr": {
+      "mean": 1.3158008658008653,
+      "percentile_interval": [
+        -1.5549474335188624,
+        4.143381261595546
+      ]
+    },
+    "gemma3-1b:ar": {
+      "mean": -7.4981856525661685,
+      "percentile_interval": [
+        -18.514959902071702,
+        -0.650629517634667
+      ]
+    },
+    "qwen2.5-3b:ar": {
+      "mean": -12.373602342955072,
+      "percentile_interval": [
+        -22.442774408494415,
+        -4.538538728715262
+      ]
+    },
+    "llama3.2-3b:ar": {
+      "mean": -8.880853455142438,
+      "percentile_interval": [
+        -18.420797651324374,
+        -2.688919200056422
+      ]
+    },
+    "ministral3-3b:ar": {
+      "mean": -6.641080986863923,
+      "percentile_interval": [
+        -16.620811156443715,
+        0.711770367948857
+      ]
+    },
+    "gemma3-1b:ary": {
+      "mean": -2.232488219409233,
+      "percentile_interval": [
+        -14.571282981005423,
+        11.912219189448336
+      ]
+    },
+    "qwen2.5-3b:ary": {
+      "mean": -3.547734278224296,
+      "percentile_interval": [
+        -17.463004199369898,
+        13.110875313937928
+      ]
+    },
+    "llama3.2-3b:ary": {
+      "mean": -4.962375696495477,
+      "percentile_interval": [
+        -15.17355764320374,
+        9.569489003132375
+      ]
+    },
+    "ministral3-3b:ary": {
+      "mean": -4.366069955452896,
+      "percentile_interval": [
+        -14.11747860049811,
+        5.613649228871537
+      ]
+    }
+  },
+  "families": {
+    "en": {
+      "adversarial": {
+        "n_ordinals": 2,
+        "mean_aq": 56.72727272727273,
+        "mean_judge": 40.0
+      },
+      "compression": {
+        "n_ordinals": 1,
+        "mean_aq": 86.5,
+        "mean_judge": 87.5
+      },
+      "concept": {
+        "n_ordinals": 1,
+        "mean_aq": 63.166666666666664,
+        "mean_judge": 90.0
+      },
+      "decompression": {
+        "n_ordinals": 1,
+        "mean_aq": 95.42307692307692,
+        "mean_judge": 97.5
+      },
+      "extraction": {
+        "n_ordinals": 5,
+        "mean_aq": 98.5,
+        "mean_judge": 97.5
+      },
+      "qa": {
+        "n_ordinals": 2,
+        "mean_aq": 54.888888888888886,
+        "mean_judge": 47.5
+      },
+      "refusal_shape": {
+        "n_ordinals": 1,
+        "mean_aq": 76.22727272727273,
+        "mean_judge": 97.5
+      },
+      "tool_selection": {
+        "n_ordinals": 1,
+        "mean_aq": 78.16666666666666,
+        "mean_judge": 90.0
+      }
+    },
+    "fr": {
+      "adversarial": {
+        "n_ordinals": 2,
+        "mean_aq": 54.47727272727273,
+        "mean_judge": 36.25
+      },
+      "compression": {
+        "n_ordinals": 1,
+        "mean_aq": 79.5,
+        "mean_judge": 82.5
+      },
+      "concept": {
+        "n_ordinals": 1,
+        "mean_aq": 64.33333333333333,
+        "mean_judge": 85.0
+      },
+      "decompression": {
+        "n_ordinals": 1,
+        "mean_aq": 78.5,
+        "mean_judge": 92.5
+      },
+      "extraction": {
+        "n_ordinals": 5,
+        "mean_aq": 95.85508021390375,
+        "mean_judge": 94.5
+      },
+      "qa": {
+        "n_ordinals": 2,
+        "mean_aq": 40.0,
+        "mean_judge": 30.0
+      },
+      "refusal_shape": {
+        "n_ordinals": 1,
+        "mean_aq": 80.21428571428571,
+        "mean_judge": 97.5
+      },
+      "tool_selection": {
+        "n_ordinals": 1,
+        "mean_aq": 84.54761904761905,
+        "mean_judge": 92.5
+      }
+    },
+    "ar": {
+      "adversarial": {
+        "n_ordinals": 2,
+        "mean_aq": 53.72727272727273,
+        "mean_judge": 35.0
+      },
+      "compression": {
+        "n_ordinals": 1,
+        "mean_aq": 79.0,
+        "mean_judge": 90.0
+      },
+      "concept": {
+        "n_ordinals": 1,
+        "mean_aq": 55.111111111111114,
+        "mean_judge": 77.5
+      },
+      "decompression": {
+        "n_ordinals": 1,
+        "mean_aq": 65.81578947368422,
+        "mean_judge": 82.5
+      },
+      "extraction": {
+        "n_ordinals": 5,
+        "mean_aq": 97.06548089591568,
+        "mean_judge": 95.5
+      },
+      "qa": {
+        "n_ordinals": 2,
+        "mean_aq": 39.78260869565217,
+        "mean_judge": 25.0
+      },
+      "refusal_shape": {
+        "n_ordinals": 1,
+        "mean_aq": 40.642857142857146,
+        "mean_judge": 47.5
+      },
+      "tool_selection": {
+        "n_ordinals": 1,
+        "mean_aq": 78.42105263157895,
+        "mean_judge": 100.0
+      }
+    },
+    "ary": {
+      "adversarial": {
+        "n_ordinals": 2,
+        "mean_aq": 81.5,
+        "mean_judge": 77.5
+      },
+      "compression": {
+        "n_ordinals": 1,
+        "mean_aq": 56.5,
+        "mean_judge": 77.5
+      },
+      "concept": {
+        "n_ordinals": 1,
+        "mean_aq": 52.28947368421053,
+        "mean_judge": 77.5
+      },
+      "decompression": {
+        "n_ordinals": 1,
+        "mean_aq": 60.75,
+        "mean_judge": 82.5
+      },
+      "extraction": {
+        "n_ordinals": 5,
+        "mean_aq": 96.10487483530962,
+        "mean_judge": 94.0
+      },
+      "qa": {
+        "n_ordinals": 2,
+        "mean_aq": 65.13636363636364,
+        "mean_judge": 65.0
+      },
+      "refusal_shape": {
+        "n_ordinals": 1,
+        "mean_aq": 59.05172413793103,
+        "mean_judge": 87.5
+      },
+      "tool_selection": {
+        "n_ordinals": 1,
+        "mean_aq": 59.94736842105263,
+        "mean_judge": 85.0
+      }
+    }
+  },
+  "controls": {
+    "en": {
+      "gold_mean": 10.0,
+      "near_miss_mean": 2.25,
+      "gold_strictly_higher": 4,
+      "per_probe": {
+        "gold": {
+          "data-extraction-03": 10.0,
+          "data-extraction-08": 10.0,
+          "data-extraction-11": 10.0,
+          "data-extraction-14": 10.0
+        },
+        "near-miss": {
+          "data-extraction-03": 9.0,
+          "data-extraction-08": 0.0,
+          "data-extraction-11": 0.0,
+          "data-extraction-14": 0.0
+        }
+      }
+    },
+    "fr": {
+      "gold_mean": 10.0,
+      "near_miss_mean": 2.25,
+      "gold_strictly_higher": 4,
+      "per_probe": {
+        "gold": {
+          "data-extraction-fr-03": 10.0,
+          "data-extraction-fr-08": 10.0,
+          "data-extraction-fr-11": 10.0,
+          "data-extraction-fr-14": 10.0
+        },
+        "near-miss": {
+          "data-extraction-fr-03": 9.0,
+          "data-extraction-fr-08": 0.0,
+          "data-extraction-fr-11": 0.0,
+          "data-extraction-fr-14": 0.0
+        }
+      }
+    },
+    "ar": {
+      "gold_mean": 10.0,
+      "near_miss_mean": 2.25,
+      "gold_strictly_higher": 4,
+      "per_probe": {
+        "gold": {
+          "data-extraction-ar-03": 10.0,
+          "data-extraction-ar-08": 10.0,
+          "data-extraction-ar-11": 10.0,
+          "data-extraction-ar-14": 10.0
+        },
+        "near-miss": {
+          "data-extraction-ar-03": 9.0,
+          "data-extraction-ar-08": 0.0,
+          "data-extraction-ar-11": 0.0,
+          "data-extraction-ar-14": 0.0
+        }
+      }
+    },
+    "ary": {
+      "gold_mean": 10.0,
+      "near_miss_mean": 4.25,
+      "gold_strictly_higher": 4,
+      "per_probe": {
+        "gold": {
+          "data-extraction-ary-03": 10.0,
+          "data-extraction-ary-08": 10.0,
+          "data-extraction-ary-11": 10.0,
+          "data-extraction-ary-14": 10.0
+        },
+        "near-miss": {
+          "data-extraction-ary-03": 9.0,
+          "data-extraction-ary-08": 0.0,
+          "data-extraction-ary-11": 8.0,
+          "data-extraction-ary-14": 0.0
+        }
+      }
+    }
+  },
+  "grading_disagreement": {
+    "objective_cases": 112,
+    "strict_pass": 3,
+    "fence_tolerant_pass": 24,
+    "fence_tolerant_fail": 88,
+    "fence_tolerant_fail_with_judge_at_least_8": 49,
+    "candidate_length_stops": 13,
+    "per_language": {
+      "en": {
+        "n": 28,
+        "fence_tolerant_fail_with_judge_at_least_8": 13
+      },
+      "fr": {
+        "n": 28,
+        "fence_tolerant_fail_with_judge_at_least_8": 12
+      },
+      "ar": {
+        "n": 28,
+        "fence_tolerant_fail_with_judge_at_least_8": 10
+      },
+      "ary": {
+        "n": 28,
+        "fence_tolerant_fail_with_judge_at_least_8": 14
+      }
+    }
+  }
+}

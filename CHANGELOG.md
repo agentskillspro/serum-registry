@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- Reproducible full multilingual data-extraction study with four candidate models, four languages, 224 generations, 256 live judge evaluations, archived evidence and independent exact-output analysis (#7).
 - Three matched data-extraction batteries (14 probes each): French (`data-extraction-fr`), Modern Standard Arabic (`data-extraction-ar`), and Moroccan Darija (`data-extraction-ary`).
 - Tests for scripts/build-index.mjs, run in CI (#14).
 - Six domain test batteries for serum, 14 probes each: `legal`, `finance`,

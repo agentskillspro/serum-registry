@@ -45,7 +45,7 @@ language-specific ID.
 
 ## Matched evaluation protocol
 
-The [local CPU study](../research/multilingual-data-extraction/README.md) completed all seven unambiguous exact-output probes for four open-weight model configurations across four languages (112 responses). A full 14-probe multi-judge study is still future work.
+The [local CPU pilot](../research/multilingual-data-extraction/README.md) completed all seven unambiguous exact-output probes for four open-weight model configurations across four languages (112 responses). The [full 14-probe study](../research/multilingual-data-extraction/full-study/README.md) now compares four open-weight models across the same four languages with 224 candidate generations and 256 live judge evaluations (including 32 controls). It uses one judge model; independent native-language validation of the judge labels and comparisons across judge families remain future work. The full study keeps the pilot separate and reports sensitivity to excluding date-ambiguous probe 04.
 
 Use the same 3 or more candidate model versions for all four languages, the
 same judge model/version, sampling settings, context and system prompt.

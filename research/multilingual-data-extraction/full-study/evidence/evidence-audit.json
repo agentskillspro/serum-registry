@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "languages": {
+    "en": {
+      "candidate_scores": 56,
+      "control_scores": 8,
+      "matched_judge_calls": 64
+    },
+    "fr": {
+      "candidate_scores": 56,
+      "control_scores": 8,
+      "matched_judge_calls": 64
+    },
+    "ar": {
+      "candidate_scores": 56,
+      "control_scores": 8,
+      "matched_judge_calls": 64
+    },
+    "ary": {
+      "candidate_scores": 56,
+      "control_scores": 8,
+      "matched_judge_calls": 64
+    }
+  },
+  "total_candidate_scores": 224,
+  "total_control_scores": 32,
+  "human_review": "not performed; blank worksheet generated"
+}

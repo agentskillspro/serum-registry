@@ -1,0 +1,79 @@
+name: Matched multilingual research run
+on:
+  push:
+    branches: ['research/full-multilingual-comparison']
+    paths: ['.github/workflows/serum-full-study.yml']
+permissions:
+  contents: read
+concurrency:
+  group: serum-full-study
+  cancel-in-progress: false
+jobs:
+  capture:
+    if: github.repository == 'AnasBedr/serum-registry'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [gemma3-1b, qwen2.5-3b, llama3.2-3b, ministral3-3b]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Capture actual model responses
+        env:
+          LLAMA_THREADS: '4'
+        working-directory: research/multilingual-data-extraction/full-study
+        run: |
+          bash install-llama.sh "$RUNNER_TEMP/llama-tools"
+          bash run-model.sh "${{ matrix.model }}" "$RUNNER_TEMP/evidence" "$RUNNER_TEMP/llama-tools"
+      - name: Save candidate evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidate-${{ matrix.model }}
+          path: |
+            ${{ runner.temp }}/evidence/raw
+            ${{ runner.temp }}/evidence/models
+            ${{ runner.temp }}/evidence/*.server.log
+          retention-days: 2
+          if-no-files-found: warn
+  judge:
+    if: github.repository == 'AnasBedr/serum-registry'
+    needs: capture
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [en, fr, ar, ary]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: candidate-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/evidence
+      - name: Prepare and score complete replay grid
+        env:
+          LLAMA_THREADS: '4'
+        working-directory: research/multilingual-data-extraction/full-study
+        run: |
+          python prepare_replays.py "$RUNNER_TEMP/evidence"
+          bash install-llama.sh "$RUNNER_TEMP/llama-tools"
+          bash install-serum.sh "$RUNNER_TEMP/llama-tools"
+          bash run-judge.sh "${{ matrix.language }}" "$RUNNER_TEMP/evidence" "$RUNNER_TEMP/llama-tools" "$RUNNER_TEMP/llama-tools/serum"
+      - name: Save judge evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scored-${{ matrix.language }}
+          path: |
+            ${{ runner.temp }}/evidence/scores
+            ${{ runner.temp }}/evidence/models/phi4-mini-judge.json
+            ${{ runner.temp }}/evidence/phi4-mini-judge-*.log
+          retention-days: 2
+          if-no-files-found: warn

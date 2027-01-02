@@ -1,0 +1,54 @@
+{
+  "run_id": 52964187409,
+  "head_sha": "302ab03abb5051bef93f7fd890507cfa6df7af10",
+  "artifacts": [
+    {
+      "name": "scored-fr.zip",
+      "id": 18331550456,
+      "sha256": "15d73b57cf61644cd7c3d2c016eb9ee076e44698a1494786b6772a52c20c77dc",
+      "size": 57776
+    },
+    {
+      "name": "scored-ary.zip",
+      "id": 18330783239,
+      "sha256": "a797eda10149ae62f37b6cb633c9d731ba8bd4c194bb1dd6fe5c93d4e657dfff",
+      "size": 64550
+    },
+    {
+      "name": "candidate-ministral3-3b.zip",
+      "id": 18330346298,
+      "sha256": "531f3ec447a83254029243879a48574396d6bacfe7ab0fe0513e623d1d26961c",
+      "size": 24090
+    },
+    {
+      "name": "scored-en.zip",
+      "id": 18330083114,
+      "sha256": "5f0df25b06dac2fb57ac8b1fb7d24b0968d2bcea823396007a2a2e2ef61447db",
+      "size": 50954
+    },
+    {
+      "name": "candidate-llama3.2-3b.zip",
+      "id": 18330017253,
+      "sha256": "ea559e0661d556cf91bc7d1107312ced1b72165efcf98f2a42c7170bc6bc6885",
+      "size": 23381
+    },
+    {
+      "name": "scored-ar.zip",
+      "id": 18329873082,
+      "sha256": "7d76db564417da0815002677bbf44ec943596cb7c2b1b16ddc4ce9e66c9f53bc",
+      "size": 57218
+    },
+    {
+      "name": "candidate-gemma3-1b.zip",
+      "id": 18329816276,
+      "sha256": "0be3a8b462b1bcf2dbac9719f2825006fc9583b9d176be671ccf0baa769f84d2",
+      "size": 22226
+    },
+    {
+      "name": "candidate-qwen2.5-3b.zip",
+      "id": 18329254665,
+      "sha256": "a67ff7e352f451c418865e2760233a4483f23cb10e1fb9c73e150ece5c2e8513",
+      "size": 20776
+    }
+  ]
+}
